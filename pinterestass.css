@@ -1,0 +1,210 @@
+body{
+    width: 100%;
+    overflow-x: hidden;
+    
+    
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    height: 80px;
+    /* background-color: yellow; */
+    position:sticky;
+    top: 0;
+    background-color: white;
+}
+.pinterest{
+    color: red;
+    font-size: 25px;
+}
+.right{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-left: 20px;
+    cursor: pointer;
+}
+.explore{
+    font-size: 18px;
+    width: 80px;
+    height: 30px;
+    padding: 10px 8px;
+    text-align: center;
+    margin-top: 10px;
+
+    
+}
+.explore:hover{
+    background-color:rgb(199, 195, 195);
+    border-radius: 40px;
+}
+.left{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.tnt{
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+    color: blue;
+    
+}
+.tnt div{
+    cursor: pointer;
+}
+.log{
+    width: 100px;
+    height: 50px;
+    background-color: red;
+    border: none;
+    border-radius: 20px;
+    color: white;
+    cursor: pointer;
+}
+.sign{
+    width: 100px;
+    height: 50px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+}
+.but{
+    display: flex;
+    gap: 10px;
+}
+.ideas{
+    color: white;
+    width: 500px;
+    /* text-align: center; */
+    font-size: 30px;
+    padding: 100px 40px;
+
+}
+.food{
+    background-image:url(./image/food1.jpg);
+    width: 100%;
+    height: 500px;
+    display: flex;
+}
+.loginpage{
+background-color: white;
+height: 500px;
+width: 500px;
+
+}
+.loginpage img{
+margin-top: 70px;
+margin-left: 220px;
+}
+.come{
+font-size: 30px;
+text-align:center;
+}
+form{
+margin-left: 130px;
+margin-top: 40px;
+}
+form input{
+width:250px;
+height: 40px;
+border-radius: 10px;
+border: 1px solid gray;
+}
+form input:hover{
+border: 1px solid  blue;
+}
+#forgot{
+color: blue;
+margin-top: 10px;
+}
+form button{
+width: 250px;
+height: 40px;
+background-color: red;
+border-radius: 10px;
+border: none;
+margin-top: 10px;
+color: white;
+
+}
+.form b{
+    margin-left: 110px;
+    
+}
+.overall{
+    display: flex;
+    margin-top: 40px;
+    /* height: 900px; */
+
+}
+.images{
+    width: 50%;
+    height: 600px;
+    background-image: url(./image/foodpaper.jpg); 
+    /* border: 3px solid black; */
+    
+}
+.text{
+    width: 50%;
+    height: 600px;
+    background-color: rgb(167, 156, 156);
+    color: red;
+    text-align: center;
+    
+}
+.text h1{
+    margin-top: 200px;
+    font-size: 50px;
+
+}
+.text button{
+    width: 100px;
+    height: 40px;
+    color: white;
+    background-color: red;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+.image img{
+    position: absolute;
+    border: 2px solid white;
+}
+.over img{
+    border-radius: 50%;
+    position: relative;
+    margin-top: 490px;
+    margin-left: 80px;
+    border: 2px solid white;
+}
+.scout{
+    color: white;
+    margin-left: 190px;
+    margin-top: -40px;
+}
+.total{
+    background-color:rgb(213, 235, 236);
+    width:100%;
+    height: 750px;
+    
+}
+.save{
+    color: rgb(134, 214, 134);
+    font-size: 30px;
+    width: 40%;
+    text-align: center;
+    padding: 200px 20px;
+}
+.save button{
+    width: 100px; 
+    height: 50px;
+    background-color:red;
+    border-radius: 10px; 
+    border: none;
+    color: white;
+    font-weight: 20px;
+}
+.image-card1{
+    background-image: url(./image/);
+}

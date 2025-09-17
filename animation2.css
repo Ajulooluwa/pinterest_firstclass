@@ -1,0 +1,534 @@
+body{
+    height: 100%;
+    /* background-color: black; */
+}
+p{
+    font-size: 30px;
+    font-weight: bold;
+    
+}
+.text-container{
+    display: flex;
+    justify-self: center;
+    margin-top: 10%;
+    flex-direction: column;
+    text-align: center;
+    line-height: 5px;
+
+
+}
+.blue{
+    color: white;
+    animation: bluecolorchange 2s;
+    
+}
+.green{
+    color: white;
+    animation: greencolorchange 4s;
+}
+.gold{
+    color: white;
+    animation:goldcolorchange 6s ;
+}
+.light-green{
+    color: white;
+    animation:lightgreenchange 8s ;
+}
+/* .blue, .green, .light-green, .gold {
+    display: none;
+} */
+@keyframes bluecolorchange{
+    to {
+        color: blue;
+    }
+}
+@keyframes greencolorchange {
+    to {
+        color: green;
+    }
+    
+}
+@keyframes lightgreenchange {
+    to {
+        color: lightseagreen;
+    }
+}
+@keyframes goldcolorchange {
+        to {
+            color: gold;
+        }
+}
+.rolling-text{
+    width: 100px;
+    height: 100px; 
+    background-color: yellow;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: rotatecircle 5s linear infinite;
+}
+@keyframes rotatecircle {
+    to {
+        transform: rotate(360deg);
+    
+    }
+    
+}
+.rolling{
+    width: 150px;
+    height: 150px;
+    background-color: red;
+    border-radius:50% ;
+    position: relative;
+    animation: rollingeffect 5s linear infinite;
+}
+.static-text{
+    font-size: 35px;
+    font-weight: bold;
+    position: absolute;
+    margin-top: -90px;
+    left: 46px;
+}
+
+@keyframes rollingeffect {
+    to {
+        transform: rotate(360deg);
+    }
+}
+.big-container{
+    width: 800px;
+    height: 400px;
+    background-color: 
+    black;
+    display: flex;
+    justify-self: center;
+    align-items:flex-end;
+
+}
+.chart{
+    width: 133px;
+    opacity: 0.3;
+    /* transform: scaleY(0); */
+    animation: grow 4s;
+    transform-origin: bottom;
+}
+.chart1{
+    background-color: #088afa;
+    height: 250px;
+}
+.chart2{
+    background-color:#e44e9d;
+    height: 300px;
+}
+.chart3{
+    background-color:#14aa56;
+    height: 200px;
+}
+.chart4{
+    background-color: #0a89f7;
+    height: 150px;
+}
+.chart5{
+    background-color: #761bd7;
+    height: 100px;
+}
+.chart6{
+    background-color: #fce10b;
+    height: 50px;
+}
+
+@keyframes grow{
+    to {
+        transform: scaleY(1);
+        
+    }
+    from {
+        transform: scaleY(0);
+    }
+}
+.chart:hover{
+    width:143px;
+    opacity: 1;
+    transition-duration: 2s;
+    transition-timing-function: ;
+}
+
+.one-income{
+    width: 71%;
+    height: 300px;
+    background-color: #00b4ff;
+     border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    padding-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: space-between;
+    color:  #ffffeb;
+    overflow: hidden;
+    animation: streams 3s ease;
+    transform-origin: left;
+
+}
+
+.two-income{
+    width: 29%;
+    height: 300px;
+    background-color: #ffffeb;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    padding-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: space-between;
+    color:  #00b4ff;
+    overflow: hidden;
+    animation: streams 2s forwards ease 3s;
+    transform-origin: left;
+    visibility: hidden;
+    
+}
+   
+
+.income-streams{
+    display: flex;
+    margin-top: 30px;
+    padding: 0 80px;
+    
+
+}
+h4{
+    font-size: 150px;
+    margin: 0;
+    font-weight: bolder;
+    margin-bottom: -70px;
+    margin-right: -50px;
+}
+
+.income-streams p{
+    font-size: 20px;
+    padding-right: 30px;
+}
+
+@keyframes streams {
+    from {
+        transform: scaleX(0);
+    }
+    to {
+        transform: scaleX(1);
+        visibility: visible;
+    }
+    
+}
+.person-stacks{
+    width: 100%;
+    height: 90vh;
+    background-color: #fbebff;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    margin-top: 150px;
+    position: relative;
+}
+.stack1{
+    width: 250px;
+    height: 50px;
+    background-color: black;
+    animation: falling .5s forwards 2.5s;
+    visibility: hidden;
+}
+.stack2{
+    width: 280px;
+    height: 50px;
+    background-color: #e9417e;
+    animation: falling .5s forwards 2s;
+    visibility: hidden;
+}
+.stack3{
+    width: 300px;
+    height: 60px;
+    background-color: #6223c6;
+    animation: falling .5s forwards 1.5s;
+    visibility: hidden;
+}
+.stack4{
+    width: 320px;
+    height: 80px;
+    background-color: #96e652;
+    animation: falling .5s forwards 1s;
+    visibility: hidden;
+}
+.stack5{
+    width: 350px;
+    height: 100px;
+    background-color: #0089ff;
+    animation: falling .5s forwards
+    ;
+    visibility: hidden;
+}
+.stacks{
+    position: absolute;
+    right:300px;
+    top: 18px;
+}
+.person{
+    z-index: 20;
+}
+@keyframes falling{
+    from {
+        transform: translateY(-20px);
+    }
+    to {
+        transform: translateY(0);
+        visibility: visible;
+    }
+}
+.nigeria{
+    width: 80vw;
+    height: 500px;
+    background-color: white;
+    justify-self: center;
+    margin-top:30px ;
+    margin-bottom: 100px;
+    /* background-color:red; */
+}
+.sub-nigeria1{
+    display: flex;
+    width: 100%;
+    height: 40px;
+    color: white;
+    text-align: center;
+
+}
+ .sub-nigeria11{
+    width: 40%;
+    height: 40px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    animation: fall 0.5s forwards 2.5s;
+    visibility: hidden;
+} 
+.sub-nigeria1 h3{
+    font-weight: bolder;
+    margin-left: 10px;
+}
+.sub-nigeria1 span{
+    margin-right: 10px;
+}
+ .sub-nigeria12{
+    width: 60%;
+    height: 40px;
+    background-color: pink;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    animation: fall 0.5s forwards 3s;
+    visibility: hidden;
+} 
+.sub-nigeria2{
+    width: 100%;
+    height: 150px;
+    display: flex;
+}
+ .sub-nigeria21{
+    width: 30%;
+    height: 150px;
+    background-color:rgb(228, 102, 18);
+    color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    animation: fall 0.5s forwards 1s;
+    visibility: hidden;
+} 
+.sub-nigeria21 h3{
+    font-size: 40px;
+    font-weight: bolder;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.sub-nigeria21 span{
+    margin-left: 10px;
+}
+ .sub-nigeria22{
+    width: 70%;
+    height: 150px;
+}
+.sub-nigeria221{
+    width: 100%;
+    height: 50px;
+    background-color: yellow;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    animation: fall 0.5s forwards 2s;
+    visibility: hidden;
+}
+.sub-nigeria22 h3{
+    margin-left: 10px;
+
+}
+.sub-nigeria22 span{
+    margin-right: 10px;
+}
+.sub-nigeria222{
+    width: 100%;
+    height: 100px;
+    background-color: purple;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    animation: fall 0.5s forwards 1.5s;
+    visibility: hidden;
+}
+.sub-nigeria222 h3{
+    font-size: 40px;
+    font-weight: bolder;
+}
+.sub-nigeria3{
+    width: 100%;
+    height: 110px;
+    background-color: rgb(2, 82, 2);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    animation: fall 0.5s forwards 0.5s;
+    visibility: hidden;
+}
+.sub-nigeria3 h3{
+    font-size: 50px;
+    font-weight: bolder;
+    margin-left: 10px;
+}
+.sub-nigeria3 span{
+    margin-right: 10px;
+}
+.sub-nigeria4{
+    margin-top:-20px;
+    width: 100%;
+    height: 200px;
+    background-color: rgb(43, 139, 202);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    animation: fall 0.5s forwards 0s ;
+    visibility: hidden;
+
+} 
+.sub-nigeria4 h3{
+    font-size: 60px;
+    font-weight: bolder;
+    margin-left: 15px;
+}
+.sub-nigeria4 span{
+    margin-right: 10px;
+}
+@keyframes fall {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(1);
+        visibility: visible;
+    }
+    
+}
+.top-chart{
+    display: flex;
+}
+.text{
+    width: 250px;
+    height:500px;
+    /* background-color: yellow; */
+}
+.line{
+    width: 4px;
+    height:500px;
+    background-color: black;
+}
+.chat{
+    width: 800px;
+    height: 500px;
+    /* display: flex; */
+    /* flex-direction: column; */
+    /* gap:10px; */
+    margin-top: 10px;
+}
+.chata{
+    height:50px;
+    margin-top: 10px;
+}
+.chat1{
+    width:700px;
+    background-color:rgb(79, 79, 216);
+    animation: chat 2s forwards 0s;
+    transform-origin: left;
+    visibility: hidden;
+}
+.chat2{
+    width: 680px;
+    background-color: #0089ff;
+    animation: chat 2s forwards 0.5s;
+    transform-origin: left;
+    visibility: hidden;
+}
+.chat3{
+    width: 500px;
+    background-color: red;
+    animation: chat 2s forwards 1s;
+    transform-origin: left;
+    visibility: hidden;
+}
+.chat4{
+    width: 500px;
+    background-color: blue;
+    animation: chat 2s forwards 1.5s;
+    transform-origin: left;
+    visibility: hidden;
+}
+.chat5{
+    width: 150px;
+    background-color: orange;
+    animation: chat 2s forwards 2s;
+    transform-origin: left;
+    visibility: hidden;
+}
+.chat6{
+    width: 100px;
+    background-color: green;
+    animation: chat 2s forwards 2.5s;
+    transform-origin: left;
+    visibility: hidden;
+}
+.chat7{
+    width:70px;
+    background-color: rgb(226, 68, 142);
+    animation: chat 2s forwards 3s;
+    transform-origin: left;
+    visibility: hidden;
+}
+.chat8{
+    width: 20px;
+    background-color: black;
+    animation: chat 2s forwards 3.5s;
+    transform-origin: left;
+    visibility: hidden;
+}
+@keyframes chat{
+    from{
+        transform:scaleX(0);
+    }
+    to {
+        transform: scaleX(1);
+        visibility: visible;
+    }
+}

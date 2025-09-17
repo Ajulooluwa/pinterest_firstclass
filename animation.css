@@ -1,0 +1,150 @@
+body{
+    overflow-x: hidden;
+}
+.square{
+    width: 200px;
+    height: 200px;
+    background-color: black;
+    /* transform: translate(100px, 50px); */
+    /* transform: rotate(150deg); */
+    transform: rotateX(0deg);;
+}
+.image{
+    transform: rotateX(300deg);
+}
+.circle{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    border-radius: 50%;
+    transform: scale(0.005);
+    animation: zoom 10s ease-in-out infinite;
+}
+.rectangle{
+    width: 200px;
+    height: 200px;
+    background-color: green;
+    margin-top: 50px;
+    transform: translateX(0);
+    animation: run 2s alternate infinite;
+}
+@keyframes zoom {
+    to {
+        transform: scale(1.5);
+        background-color:indigo    ;
+    }
+
+}
+@keyframes run {
+    to {
+        transform: translate(90vw);
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+
+    }
+    
+}
+.big-container{
+    width: 100%;
+    height:800px;
+    background-color: rgb(8, 8, 32);
+    display: flex;
+    justify-self: center;
+    align-items: flex-end;
+    gap: 30px;
+    padding-left: 100px;
+    /* margin-bottom: 50px */
+
+
+}
+.sub-container{
+    width:10%;
+    height:400px ;
+    /* background-color: red; */
+    transform-origin: bottom;
+    display: flex;
+    align-items: flex-end;
+    
+}
+.charto{
+    width: 50%;
+    background-color:rgb(102, 197, 214);
+    height: 100px;
+    transform-origin: bottom;
+    /* animation: grow 2s; */
+    border-radius: 10px 10px 0 0;
+}
+.chartu{
+    width: 50%;
+    background-color: rgb(228, 81, 113);
+    height: 100px;
+    transform-origin: bottom;
+     /* animation: grow 2s; */
+     border-radius: 10px 10px 0 0;
+}
+.chart1{
+    height: 215px;
+     animation: grow 1s;
+}
+.chart2{
+    height: 285px;
+     animation: grow 1.5s;
+}
+.chart3{
+    height: 230px;
+     animation: grow 2s;
+}
+.chart4{
+    height: 320px;
+     animation: grow 2.5s;
+}
+.chart5{
+    height: 235px;
+     animation: grow 3s;
+}
+.chart6{
+    height: 265px;
+     animation: grow 3.5s;
+}
+.chart7{
+    height: 265px;
+     animation: grow 4s;
+}
+.chart8{
+    height: 235px;
+     animation: grow 4.5s;
+}
+.chart9{
+    height: 260px;
+     animation: grow 5s;
+}
+.chart10{
+    height: 240px;
+     animation: grow 5.5s;
+}
+.chart11{
+    height:260px ;
+     animation: grow 6s;
+}
+.chart12{
+    height:240px ;
+     animation: grow 6.5s;
+}
+.chart13{
+    height: 290px;
+     animation: grow 7s;
+}
+.chart14{
+    height: 210px;
+     animation: grow 7.5s;
+}
+@keyframes grow{
+    to {
+        transform: scaleY(1);
+    }
+    from {
+        transform: scaleY(0);
+    }
+}
+
